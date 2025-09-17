@@ -1,0 +1,10 @@
+#Spec Map
+#2 ways for first mate
+M
+3
+$oo
+o#o
+oo@
+
+
+

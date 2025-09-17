@@ -1,0 +1,8 @@
+# Spec Map
+# start is blocked
+M
+4
+.$..
+oo..
+##..
+@#..

@@ -1,0 +1,9 @@
+Treasure hunt started at: 3,0
+Treasure hunt failed
+--- STATS ---
+Starting location: 3,0
+Water locations investigated: 1
+Land locations investigated: 0
+Went ashore: 0
+--- STATS ---
+No treasure found after investigating 1 locations.
